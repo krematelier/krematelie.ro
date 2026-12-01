@@ -1,0 +1,7 @@
+KREM ATELIER — prima versiune a paginii principale
+1. Dezarhivează integral folderul. Deschide index.html în browser.
+2. Înlocuiește hero.jpeg din images cu fotografia principală (același nume și format JPEG).
+3. Adaugă în images fotografiile cu numele: poveste.jpg, stroopwafels.jpg, cookies.jpg, deserturi.jpg, quiches.jpg, patiserie.jpg, pachete.jpg, ritual.jpg, corporate.jpg, evenimente.jpg, proiect-1.jpg, proiect-2.jpg, proiect-3.jpg, proiect-4.jpg. Zonele neutre se vor transforma automat în fotografii. Logo.png este extras din PDF-ul furnizat.
+4. Textele sunt în index.html și lista produselor în script.js. Culorile sunt la începutul style.css.
+5. Meniul, întrebările frecvente și selecția serviciilor funcționează local. Formularul este demonstrativ: descarcă un fișier cu solicitarea, nu trimite email. Pentru lansare, trebuie conectat la un serviciu de formulare sau backend, completate datele reale de contact și informațiile legale/de confidențialitate, verificate produsele disponibile și condițiile comerciale.
+6. Pentru publicare, încarcă toate fișierele păstrând structura directoarelor pe găzduirea ta. Nu depinde de Mobirise.
